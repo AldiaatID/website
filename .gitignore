@@ -12,6 +12,18 @@ dist
 dist-ssr
 *.local
 
+# Local env (do not commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Python (backend)
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.sqlite3
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
